@@ -1,0 +1,12 @@
+.weather-app {
+  font-family: $font-stack;
+  &__header {
+    margin-bottom: $spacing;
+  }
+  &__content {
+    padding: $spacing;
+  }
+  &__footer {
+    margin-top: $spacing;
+  }
+}

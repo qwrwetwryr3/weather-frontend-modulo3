@@ -1,0 +1,28 @@
+.place-card {
+  @include card-style(#f8f9fa);
+}
+
+.place-card {
+  margin-bottom: $spacing;
+  border-radius: 8px;
+  &__name {
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  &__temp {
+    font-size: 1.5rem;
+    color: $primary-color;
+  }
+  &__state {
+    font-size: 1rem;
+    color: $secondary-color;
+  }
+
+  // Modificadores
+  &--sunny {
+    background-color: #ffe082;
+  }
+  &--rainy {
+    background-color: #90caf9;
+  }
+}

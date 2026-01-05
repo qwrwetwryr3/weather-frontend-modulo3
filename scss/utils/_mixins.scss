@@ -1,0 +1,6 @@
+@mixin card-style($bg-color) {
+  background-color: $bg-color;
+  border: 1px solid darken($bg-color, 10%);
+  padding: $spacing;
+  border-radius: 8px;
+}

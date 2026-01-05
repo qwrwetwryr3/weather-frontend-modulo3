@@ -1,0 +1,44 @@
+.weather-app {
+  font-family: "Roboto", sans-serif;
+}
+.weather-app__header {
+  margin-bottom: 1rem;
+}
+.weather-app__content {
+  padding: 1rem;
+}
+.weather-app__footer {
+  margin-top: 1rem;
+}
+
+.place-card {
+  background-color: #f8f9fa;
+  border: 1px solid rgb(218.25, 223.5, 228.75);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.place-card {
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+.place-card__name {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.place-card__temp {
+  font-size: 1.5rem;
+  color: #0d6efd;
+}
+.place-card__state {
+  font-size: 1rem;
+  color: #6c757d;
+}
+.place-card--sunny {
+  background-color: #ffe082;
+}
+.place-card--rainy {
+  background-color: #90caf9;
+}
+
+/*# sourceMappingURL=main.css.map */
